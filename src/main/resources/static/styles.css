@@ -1,0 +1,168 @@
+/* ---------- GLOBAL ---------- */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #333;
+}
+
+a {
+    color: #FF7A00;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    background: #FF7A00;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+button:hover {
+    background: #e86c00;
+}
+
+button.secondary {
+    background: #fff;
+    color: #FF7A00;
+    border: 2px solid #FF7A00;
+}
+button.secondary:hover {
+    background: #FFF3E6;
+}
+
+/* ---------- HEADER ---------- */
+
+header {
+    background: white;
+    padding: 14px 22px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #FF7A00;
+}
+
+header nav a,
+header nav button {
+    margin-left: 14px;
+    font-size: 14px;
+}
+
+/* ---------- LAYOUT ---------- */
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.gallery-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+}
+
+/* ---------- CARDS ---------- */
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.subcard {
+    background: #FFF3E6;
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.section-title {
+    margin-top: 0;
+    color: #FF7A00;
+}
+
+.status {
+    margin-top: 10px;
+    font-size: 14px;
+}
+.status.error {
+    color: red;
+}
+.status.success {
+    color: green;
+}
+
+/* ---------- PHOTO LIST ---------- */
+
+.photos-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.photo-item {
+    background: #fff;
+    padding: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    transition: 0.15s;
+}
+
+.photo-item:hover {
+    background: #FFF3E6;
+}
+
+/* ---------- PHOTO DETAILS ---------- */
+
+.photo-preview {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+/* ---------- COMMENTS ---------- */
+
+.comment {
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+/* ---------- INPUTS ---------- */
+
+input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    background: white;
+}
+
+input:focus, textarea:focus {
+    border-color: #FF7A00;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255,122,0,0.3);
+}
+

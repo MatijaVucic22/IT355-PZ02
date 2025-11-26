@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>FotoLajk – Registracija</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+    <h1>📸 FotoLajk</h1>
+    <nav>
+        <a href="/gallery.html">Galerija</a>
+        <a href="/register.html">Registracija</a>
+        <a href="/login.html">Prijava</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Registracija</h2>
+        <input id="regUsername" type="text" placeholder="Username">
+        <input id="regEmail" type="email" placeholder="Email">
+        <input id="regPassword" type="password" placeholder="Lozinka">
+        <button onclick="registerUser()">Registruj se</button>
+        <div id="registerStatus" class="status"></div>
+    </div>
+</div>
+<script src="/js/register.js"></script>
+
+</body>
+</html>

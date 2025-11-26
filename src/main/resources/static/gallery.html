@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>FotoLajk – Galerija</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">📸 FotoLajk</div>
+    <nav>
+        <a href="/gallery.html">Galerija</a>
+        <a href="/register.html" id="registerLink">Registracija</a>
+        <a href="/login.html" id="loginLink">Prijava</a>
+        <button class="secondary" id="logoutBtn" onclick="logout()" style="display:none;">
+            Odjava
+        </button>
+    </nav>
+</header>
+
+<div class="status" id="currentUserInfo"></div>
+
+<div class="container">
+    <div class="gallery-layout">
+
+        <!-- LEVA STRANA: spisak + dodavanje fotografije -->
+        <section class="card">
+            <h2 class="section-title">Fotografije</h2>
+            <div id="photosList" class="photos-list">
+                <!-- puni ga gallery.js / loadPhotos() -->
+            </div>
+
+            <div class="subcard" id="addPhotoBox" style="margin-top:16px;">
+
+            <h3 class="section-title">Dodaj novu fotografiju</h3>
+                <small>(samo ulogovani korisnici)</small><br><br>
+
+                <input id="photoTitle" type="text" placeholder="Naslov fotografije">
+                <textarea id="photoDescription" rows="2" placeholder="Opis (opciono)"></textarea>
+                <input id="photoImageUrl" type="text" placeholder="URL slike (https://...)">
+
+                <button onclick="createPhoto()">Objavi fotografiju</button>
+                <div id="photoStatus" class="status"></div>
+            </div>
+        </section>
+
+        <!-- DESNA STRANA: detalji + komentari -->
+        <section class="card">
+            <h2 class="section-title">Detalji fotografije</h2>
+            <div id="photoDetails">
+                <p>Izaberi fotografiju iz liste levo.</p>
+            </div>
+
+            <div class="subcard" style="margin-top:16px;">
+                <h3 class="section-title">Komentari</h3>
+                <div id="commentsList">
+                    <!-- puni ga gallery.js / loadCommentsForPhoto() -->
+                </div>
+
+                <h3 class="section-title" style="margin-top:12px;">Dodaj komentar</h3>
+                <small>(ulogovan korisnik + izabrana fotografija)</small><br><br>
+                <textarea id="commentContent" rows="2" placeholder="Tvoj komentar..."></textarea>
+                <button onclick="addComment()">Pošalji komentar</button>
+                <div id="commentStatus" class="status"></div>
+            </div>
+        </section>
+
+    </div>
+</div>
+
+<script src="/js/gallery.js"></script>
+</body>
+</html>
